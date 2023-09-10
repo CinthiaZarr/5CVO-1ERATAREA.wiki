@@ -4,3 +4,11 @@ fun main() {
     println("Número Double: $numeroD")
     println("Número Float: $numeroF")
 }
+
+const val PI = 3.14159265359 // Valor constante de PI
+fun main() {
+    val radio = 16.0 // Variable decimal para el radio del círculo
+    val perimetro = 2 * PI * radio // Cálculo del perímetro de un círculo
+
+    println("El perímetro del círculo es: $perimetro")
+}
