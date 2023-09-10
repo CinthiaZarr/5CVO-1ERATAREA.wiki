@@ -1,0 +1,6 @@
+fun main() {
+    val numeroD = 1102.56 // Número decimal
+    val numeroF = numeroD.toFloat() // Convertir a Float
+    println("Número Double: $numeroD")
+    println("Número Float: $numeroF")
+}
