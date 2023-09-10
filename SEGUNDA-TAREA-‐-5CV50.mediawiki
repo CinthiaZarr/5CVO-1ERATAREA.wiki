@@ -1,4 +1,9 @@
 fun main() {
+    val numeroDecimal = 1102.56 // Aquí asignamos un número decimal
+    println("El tipo de dato que por defecto se le asigna a un número decimal es: ${numeroDecimal::class.simpleName}")
+}
+
+fun main() {
     val numeroD = 1102.56 // Número decimal
     val numeroF = numeroD.toFloat() // Convertir a Float
     println("Número Double: $numeroD")
